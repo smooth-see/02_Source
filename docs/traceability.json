@@ -1,0 +1,121 @@
+[
+  {
+    "acceptance": "AC-01",
+    "requirements": "FR-01",
+    "test": "T-01",
+    "status": "PASS (structural)",
+    "evidence": "One H1 and identity in each locale; automated-results.json."
+  },
+  {
+    "acceptance": "AC-02",
+    "requirements": "FR-02,FR-03",
+    "test": "T-02",
+    "status": "PASS (structural)",
+    "evidence": "Four locales contain education and nine course headings."
+  },
+  {
+    "acceptance": "AC-03",
+    "requirements": "FR-04",
+    "test": "T-03",
+    "status": "PASS (structural)",
+    "evidence": "Four project cards; supplied source/notebook URLs preserved. External availability not asserted."
+  },
+  {
+    "acceptance": "AC-04",
+    "requirements": "FR-05,FR-06",
+    "test": "T-04",
+    "status": "PASS (structural)",
+    "evidence": "Three hobbies and future plans in generated pages."
+  },
+  {
+    "acceptance": "AC-05",
+    "requirements": "FR-07",
+    "test": "T-05",
+    "status": "PASS (structural)",
+    "evidence": "Matching nested translation schema, UTF-8, metadata and language declarations."
+  },
+  {
+    "acceptance": "AC-06",
+    "requirements": "FR-08",
+    "test": "T-06",
+    "status": "PASS (hosted + harness)",
+    "evidence": "All anchors resolve; EN-to-KK switching retained #projects on the public host. Hash regressions covered by harness."
+  },
+  {
+    "acceptance": "AC-07",
+    "requirements": "FR-09,NFR-04",
+    "test": "T-07",
+    "status": "PASS (structural)",
+    "evidence": "GitHub professional contact and privacy; no forms/private identifiers."
+  },
+  {
+    "acceptance": "AC-08",
+    "requirements": "FR-10",
+    "test": "T-08",
+    "status": "PASS (hosted + harness)",
+    "evidence": "Real hosted Software and Applied AI controls each showed their two matching projects; All restored four."
+  },
+  {
+    "acceptance": "AC-09",
+    "requirements": "FR-11",
+    "test": "T-09",
+    "status": "PASS (hosted + harness)",
+    "evidence": "Hosted Georgian mobile menu opens, Escape closes with focus returned, and Projects closes the menu with #projects."
+  },
+  {
+    "acceptance": "AC-10",
+    "requirements": "NFR-02,NFR-03",
+    "test": "T-10",
+    "status": "PARTIAL",
+    "evidence": "Labels, alt text, skip link, focus/reduced-motion rules checked in source. Full keyboard/contrast/screen-reader audit not completed."
+  },
+  {
+    "acceptance": "AC-11",
+    "requirements": "NFR-01",
+    "test": "T-11",
+    "status": "PASS (hosted browser)",
+    "evidence": "All four locales at actual 360, 390, 768 and 1440 CSS px; document scroll width equals viewport width in all 16 cases."
+  },
+  {
+    "acceptance": "AC-12",
+    "requirements": "NFR-05",
+    "test": "T-12",
+    "status": "PASS (source)",
+    "evidence": "Existing local targets, safe rel attributes, CSP source, no third-party runtime code or deploy-tree secrets. Hosted enforcement pending."
+  },
+  {
+    "acceptance": "AC-13",
+    "requirements": "NFR-06",
+    "test": "T-13",
+    "status": "PASS (file sizes)",
+    "evidence": "All locale initial-resource totals below 150 KiB; not a measured network speed score."
+  },
+  {
+    "acceptance": "AC-14",
+    "requirements": "NFR-07",
+    "test": "T-14",
+    "status": "PASS (build)",
+    "evidence": "Deterministic rebuild; README/AGENTS and commands present. Source archived with actual Git history."
+  },
+  {
+    "acceptance": "AC-15",
+    "requirements": "FR-12,NFR-08",
+    "test": "T-15",
+    "status": "PASS (source/harness + hosted)",
+    "evidence": "Static no-JS fallback/source and harness verified; unknown hosted path displayed the custom 404 with four locale recovery links."
+  },
+  {
+    "acceptance": "AC-16",
+    "requirements": "NFR-05,NFR-08",
+    "test": "T-16",
+    "status": "PASS (hosted core checks)",
+    "evidence": "Public HTTPS opened without certificate bypass. Four locales, mobile views, hero assets, filters, language context, navigation and 404 exercised; response-header enforcement not independently recorded."
+  },
+  {
+    "acceptance": "AC-17",
+    "requirements": "NFR-01,NFR-08",
+    "test": "T-17",
+    "status": "PARTIAL",
+    "evidence": "Local browser inspection exists; separate Safari verification not recorded."
+  }
+]

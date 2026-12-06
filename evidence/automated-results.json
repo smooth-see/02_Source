@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-06",
+  "initial_resource_bytes": {
+    "en": 33494,
+    "ru": 37320,
+    "kk": 37802,
+    "ka": 42671
+  },
+  "passed": 55,
+  "failed": 0,
+  "results": [
+    {
+      "id": "T-05a",
+      "description": "All four nested dictionary keys and array shapes match",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-01-en",
+      "description": "One H1 and complete basic structure",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-02-en",
+      "description": "Education/courses represented by 9 H4 entries",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-03-en",
+      "description": "Four project cards and all supplied notebook/source links",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-04-en",
+      "description": "All three hobbies and future plan present",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-05-en",
+      "description": "Locale declaration, UTF8 and translated metadata",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-06-en",
+      "description": "Every section anchor resolves with unique IDs",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-07-en",
+      "description": "GitHub contact; no forms or private birth date/student ID",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-10-en",
+      "description": "All images have alt; navigation has labels; skip exists",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12a-en",
+      "description": "Local assets/language alternates exist",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12b-en",
+      "description": "External new tabs have rel protections",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12c-en",
+      "description": "No third-party runtime scripts/fonts or inline script/style",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12d-en",
+      "description": "Restrictive CSP, no eval or injected HTML",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-01-ru",
+      "description": "One H1 and complete basic structure",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-02-ru",
+      "description": "Education/courses represented by 9 H4 entries",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-03-ru",
+      "description": "Four project cards and all supplied notebook/source links",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-04-ru",
+      "description": "All three hobbies and future plan present",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-05-ru",
+      "description": "Locale declaration, UTF8 and translated metadata",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-06-ru",
+      "description": "Every section anchor resolves with unique IDs",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-07-ru",
+      "description": "GitHub contact; no forms or private birth date/student ID",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-10-ru",
+      "description": "All images have alt; navigation has labels; skip exists",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12a-ru",
+      "description": "Local assets/language alternates exist",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12b-ru",
+      "description": "External new tabs have rel protections",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12c-ru",
+      "description": "No third-party runtime scripts/fonts or inline script/style",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12d-ru",
+      "description": "Restrictive CSP, no eval or injected HTML",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-01-kk",
+      "description": "One H1 and complete basic structure",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-02-kk",
+      "description": "Education/courses represented by 9 H4 entries",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-03-kk",
+      "description": "Four project cards and all supplied notebook/source links",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-04-kk",
+      "description": "All three hobbies and future plan present",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-05-kk",
+      "description": "Locale declaration, UTF8 and translated metadata",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-06-kk",
+      "description": "Every section anchor resolves with unique IDs",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-07-kk",
+      "description": "GitHub contact; no forms or private birth date/student ID",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-10-kk",
+      "description": "All images have alt; navigation has labels; skip exists",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12a-kk",
+      "description": "Local assets/language alternates exist",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12b-kk",
+      "description": "External new tabs have rel protections",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12c-kk",
+      "description": "No third-party runtime scripts/fonts or inline script/style",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12d-kk",
+      "description": "Restrictive CSP, no eval or injected HTML",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-01-ka",
+      "description": "One H1 and complete basic structure",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-02-ka",
+      "description": "Education/courses represented by 9 H4 entries",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-03-ka",
+      "description": "Four project cards and all supplied notebook/source links",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-04-ka",
+      "description": "All three hobbies and future plan present",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-05-ka",
+      "description": "Locale declaration, UTF8 and translated metadata",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-06-ka",
+      "description": "Every section anchor resolves with unique IDs",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-07-ka",
+      "description": "GitHub contact; no forms or private birth date/student ID",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-10-ka",
+      "description": "All images have alt; navigation has labels; skip exists",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12a-ka",
+      "description": "Local assets/language alternates exist",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12b-ka",
+      "description": "External new tabs have rel protections",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12c-ka",
+      "description": "No third-party runtime scripts/fonts or inline script/style",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12d-ka",
+      "description": "Restrictive CSP, no eval or injected HTML",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-15d",
+      "description": "Mobile navigation visible by default; enhanced class hides it",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-10b",
+      "description": "Visible focus and reduced-motion rules present",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-13",
+      "description": "Initial local uncompressed resources below 150 KiB",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-15e",
+      "description": "Four-language recovery page and server 404 mapping",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-14",
+      "description": "Regeneration is deterministic",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    },
+    {
+      "id": "T-12e",
+      "description": "No credential or repository files in deploy tree",
+      "result": "PASS",
+      "type": "automated source/generated-artifact check"
+    }
+  ]
+}

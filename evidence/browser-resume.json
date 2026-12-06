@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "observations": [
+    {
+      "page": "en.html",
+      "result": "English intro and full section tree loaded locally"
+    },
+    {
+      "page": "ka.html",
+      "result": "Language selector opened Georgian page; requested mobile view visually showed wrapped Georgian text"
+    },
+    {
+      "page": "ka.html",
+      "control": "mobile menu",
+      "result": "Click opened all five section links; Escape returned aria-expanded=false"
+    },
+    {
+      "requested_width": 768,
+      "reported_window_innerWidth": 1280,
+      "result": "Viewport override did not produce exact requested CSS width; no exact-768 pass claimed"
+    },
+    {
+      "page": "ka.html",
+      "result": "Hero artwork complete with naturalWidth=700; some below-fold lazy images not loaded before scrolling"
+    },
+    {
+      "page": "https://dash.infinityfree.com/login",
+      "result": "Login form displayed; no account login or public deployment performed"
+    }
+  ]
+}

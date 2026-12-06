@@ -1,0 +1,15 @@
+sequenceDiagram
+ participant V as Visitor
+ participant P as Locale page
+ participant J as Enhancement
+ participant H as InfinityFree
+ V->>P: Open project section
+ V->>P: Select another language
+ alt JavaScript available
+  P->>J: Link click with section hash
+  J->>P: Preserve safe section hash
+ else JavaScript unavailable
+  P->>P: Use ordinary locale URL
+ end
+ P->>H: Request static locale document
+ H-->>V: Complete translated page

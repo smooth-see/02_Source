@@ -1,0 +1,18 @@
+acceptance,requirements,test,status,evidence
+AC-01,FR-01,T-01,PASS (structural),One H1 and identity in each locale; automated-results.json.
+AC-02,"FR-02,FR-03",T-02,PASS (structural),Four locales contain education and nine course headings.
+AC-03,FR-04,T-03,PASS (structural),Four project cards; supplied source/notebook URLs preserved. External availability not asserted.
+AC-04,"FR-05,FR-06",T-04,PASS (structural),Three hobbies and future plans in generated pages.
+AC-05,FR-07,T-05,PASS (structural),"Matching nested translation schema, UTF-8, metadata and language declarations."
+AC-06,FR-08,T-06,PASS (hosted + harness),All anchors resolve; EN-to-KK switching retained #projects on the public host. Hash regressions covered by harness.
+AC-07,"FR-09,NFR-04",T-07,PASS (structural),GitHub professional contact and privacy; no forms/private identifiers.
+AC-08,FR-10,T-08,PASS (hosted + harness),Real hosted Software and Applied AI controls each showed their two matching projects; All restored four.
+AC-09,FR-11,T-09,PASS (hosted + harness),"Hosted Georgian mobile menu opens, Escape closes with focus returned, and Projects closes the menu with #projects."
+AC-10,"NFR-02,NFR-03",T-10,PARTIAL,"Labels, alt text, skip link, focus/reduced-motion rules checked in source. Full keyboard/contrast/screen-reader audit not completed."
+AC-11,NFR-01,T-11,PASS (hosted browser),"All four locales at actual 360, 390, 768 and 1440 CSS px; document scroll width equals viewport width in all 16 cases."
+AC-12,NFR-05,T-12,PASS (source),"Existing local targets, safe rel attributes, CSP source, no third-party runtime code or deploy-tree secrets. Hosted enforcement pending."
+AC-13,NFR-06,T-13,PASS (file sizes),All locale initial-resource totals below 150 KiB; not a measured network speed score.
+AC-14,NFR-07,T-14,PASS (build),Deterministic rebuild; README/AGENTS and commands present. Source archived with actual Git history.
+AC-15,"FR-12,NFR-08",T-15,PASS (source/harness + hosted),Static no-JS fallback/source and harness verified; unknown hosted path displayed the custom 404 with four locale recovery links.
+AC-16,"NFR-05,NFR-08",T-16,PASS (hosted core checks),"Public HTTPS opened without certificate bypass. Four locales, mobile views, hero assets, filters, language context, navigation and 404 exercised; response-header enforcement not independently recorded."
+AC-17,"NFR-01,NFR-08",T-17,PARTIAL,Local browser inspection exists; separate Safari verification not recorded.

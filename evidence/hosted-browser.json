@@ -1,0 +1,213 @@
+{
+  "verified_at": "2026-12-06T08:11:36.332Z",
+  "public_url": "https://sayak-yedige.freedev.app/",
+  "browser": "Chrome",
+  "transport": "HTTPS page opened without a certificate interstitial",
+  "observations": [
+    {
+      "case": "Language switch retains section",
+      "hash": "#projects",
+      "lang": "kk",
+      "url": "https://sayak-yedige.freedev.app/kk.html#projects"
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Curiosity.\nDiscipline.\nCode.",
+      "heroLoaded": true,
+      "lang": "en",
+      "scroll": 1440,
+      "title": "Sayak Yedige — Information Systems & Software",
+      "url": "https://sayak-yedige.freedev.app/en.html#top",
+      "width": 1440
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Ізденіс.\nТәртіп.\nКод.",
+      "heroLoaded": true,
+      "lang": "kk",
+      "scroll": 1440,
+      "title": "Саяқ Едіге — ақпараттық жүйелер және бағдарламалау",
+      "url": "https://sayak-yedige.freedev.app/kk.html#top",
+      "width": 1440
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Любопытство.\nДисциплина.\nКод.",
+      "heroLoaded": true,
+      "lang": "ru",
+      "scroll": 1440,
+      "title": "Саяк Едиге — информационные системы и разработка",
+      "url": "https://sayak-yedige.freedev.app/ru.html#top",
+      "width": 1440
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "ცნობისმოყვარეობა.\nდისციპლინა.\nკოდი.",
+      "heroLoaded": true,
+      "lang": "ka",
+      "scroll": 1440,
+      "title": "საიაკ ედიგე — საინფორმაციო სისტემები და პროგრამირება",
+      "url": "https://sayak-yedige.freedev.app/ka.html#top",
+      "width": 1440
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Curiosity.\nDiscipline.\nCode.",
+      "heroLoaded": true,
+      "lang": "en",
+      "scroll": 768,
+      "title": "Sayak Yedige — Information Systems & Software",
+      "url": "https://sayak-yedige.freedev.app/en.html#top",
+      "width": 768
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Ізденіс.\nТәртіп.\nКод.",
+      "heroLoaded": true,
+      "lang": "kk",
+      "scroll": 768,
+      "title": "Саяқ Едіге — ақпараттық жүйелер және бағдарламалау",
+      "url": "https://sayak-yedige.freedev.app/kk.html#top",
+      "width": 768
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Любопытство.\nДисциплина.\nКод.",
+      "heroLoaded": true,
+      "lang": "ru",
+      "scroll": 768,
+      "title": "Саяк Едиге — информационные системы и разработка",
+      "url": "https://sayak-yedige.freedev.app/ru.html#top",
+      "width": 768
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "ცნობისმოყვარეობა.\nდისციპლინა.\nკოდი.",
+      "heroLoaded": true,
+      "lang": "ka",
+      "scroll": 768,
+      "title": "საიაკ ედიგე — საინფორმაციო სისტემები და პროგრამირება",
+      "url": "https://sayak-yedige.freedev.app/ka.html#top",
+      "width": 768
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Curiosity.\nDiscipline.\nCode.",
+      "heroLoaded": true,
+      "lang": "en",
+      "scroll": 390,
+      "url": "https://sayak-yedige.freedev.app/en.html#top",
+      "width": 390
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Ізденіс.\nТәртіп.\nКод.",
+      "heroLoaded": true,
+      "lang": "kk",
+      "scroll": 390,
+      "url": "https://sayak-yedige.freedev.app/kk.html#top",
+      "width": 390
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Любопытство.\nДисциплина.\nКод.",
+      "heroLoaded": true,
+      "lang": "ru",
+      "scroll": 390,
+      "url": "https://sayak-yedige.freedev.app/ru.html#top",
+      "width": 390
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "ცნობისმოყვარეობა.\nდისციპლინა.\nკოდი.",
+      "heroLoaded": true,
+      "lang": "ka",
+      "scroll": 390,
+      "url": "https://sayak-yedige.freedev.app/ka.html#top",
+      "width": 390
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Curiosity.\nDiscipline.\nCode.",
+      "heroLoaded": true,
+      "lang": "en",
+      "scroll": 360,
+      "url": "https://sayak-yedige.freedev.app/en.html#top",
+      "width": 360
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Ізденіс.\nТәртіп.\nКод.",
+      "heroLoaded": true,
+      "lang": "kk",
+      "scroll": 360,
+      "url": "https://sayak-yedige.freedev.app/kk.html#top",
+      "width": 360
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "Любопытство.\nДисциплина.\nКод.",
+      "heroLoaded": true,
+      "lang": "ru",
+      "scroll": 360,
+      "url": "https://sayak-yedige.freedev.app/ru.html#top",
+      "width": 360
+    },
+    {
+      "case": "Hosted responsive page",
+      "h1": "ცნობისმოყვარეობა.\nდისციპლინა.\nკოდი.",
+      "heroLoaded": true,
+      "lang": "ka",
+      "scroll": 360,
+      "url": "https://sayak-yedige.freedev.app/ka.html#top",
+      "width": 360
+    },
+    {
+      "case": "Hosted Georgian mobile menu opens",
+      "expanded": "true"
+    },
+    {
+      "case": "Hosted Escape closes menu and restores focus",
+      "expanded": "false",
+      "focused": "მენიუ\n＋"
+    },
+    {
+      "case": "Hosted mobile section navigation",
+      "expanded": "false",
+      "hash": "#projects"
+    },
+    {
+      "case": "Hosted custom 404",
+      "path": "/this-page-does-not-exist",
+      "heading": "404.",
+      "recoveryLinks": 4
+    },
+    {
+      "case": "Keyboard first focus",
+      "href": "#main",
+      "label": "Skip to content",
+      "tag": "A"
+    },
+    {
+      "case": "HTTP entry point",
+      "observedURL": "https://sayak-yedige.freedev.app/"
+    },
+    {
+      "case": "Hosted filters",
+      "software": [
+        "Ticket Booking",
+        "Spring Foundations"
+      ],
+      "appliedAI": [
+        "Speech Processing",
+        "Across Languages"
+      ],
+      "allRestored": 4,
+      "source": "Observed real button clicks on English hosted page"
+    }
+  ],
+  "limits": [
+    "HTTP entry opened HTTPS in Chrome; server redirect status not inferred from browser URL alone",
+    "Independent Safari and complete contrast/screen-reader audit not recorded"
+  ]
+}

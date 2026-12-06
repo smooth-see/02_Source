@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-06",
+  "functional": [
+    {
+      "id": "FR-01",
+      "requirement": "Present a short introduction and identity."
+    },
+    {
+      "id": "FR-02",
+      "requirement": "Show KBTU, Information Systems, school and previous lyceum."
+    },
+    {
+      "id": "FR-03",
+      "requirement": "Describe all listed completed subjects accurately."
+    },
+    {
+      "id": "FR-04",
+      "requirement": "Present four projects with supplied source links and clear team attribution."
+    },
+    {
+      "id": "FR-05",
+      "requirement": "Present boxing, First-Class Athlete rank, football and gym interests."
+    },
+    {
+      "id": "FR-06",
+      "requirement": "Present the stated goal of an IT job after university."
+    },
+    {
+      "id": "FR-07",
+      "requirement": "Offer English, Kazakh, Russian and Georgian essential content and metadata."
+    },
+    {
+      "id": "FR-08",
+      "requirement": "Provide language selection and section navigation on every language page."
+    },
+    {
+      "id": "FR-09",
+      "requirement": "Provide a public GitHub professional link and privacy statement."
+    },
+    {
+      "id": "FR-10",
+      "requirement": "Filter projects by all, software and applied AI with accessible state."
+    },
+    {
+      "id": "FR-11",
+      "requirement": "Provide usable mobile navigation and keyboard operation."
+    },
+    {
+      "id": "FR-12",
+      "requirement": "Provide a recoverable missing-page experience and graceful JS failure."
+    }
+  ],
+  "nonfunctional": [
+    {
+      "id": "NFR-01",
+      "requirement": "Responsive: no horizontal page overflow at 360, 390, 768 and 1440 CSS pixels; readable stacked layouts."
+    },
+    {
+      "id": "NFR-02",
+      "requirement": "Usability: clear heading hierarchy, consistent sections and reachable professional links."
+    },
+    {
+      "id": "NFR-03",
+      "requirement": "Accessibility: labelled navigation, visible focus, skip link, alt text, native controls and reduced-motion support; target WCAG 2.2 AA, without claiming certification."
+    },
+    {
+      "id": "NFR-04",
+      "requirement": "Privacy: omit exact birthday, private IDs, grades, address, phone and third-party personal details; no tracking or form data."
+    },
+    {
+      "id": "NFR-05",
+      "requirement": "Security: HTTPS at launch, no secrets, no third-party runtime dependencies, escaped generated text and safe outbound links."
+    },
+    {
+      "id": "NFR-06",
+      "requirement": "Performance: local SVGs, no web fonts, lazy below-fold artwork; initial uncompressed local assets plus HTML under 150 KiB."
+    },
+    {
+      "id": "NFR-07",
+      "requirement": "Maintainability: one translation dictionary, one template, shared CSS/JS, README, AGENTS, editable diagrams and reproducible checks."
+    },
+    {
+      "id": "NFR-08",
+      "requirement": "Dependability: essential content and language links work without JS; backup source, tag release and distinguish external service failures."
+    }
+  ],
+  "stories": [
+    {
+      "id": "US-01",
+      "story": "As an internship reviewer, I want a concise introduction so I can understand Sayak’s interests.",
+      "ac_id": "AC-01",
+      "acceptance": "Given any language page, when it loads, then one H1 and the introduction identify Sayak and Information Systems.",
+      "requirements": "FR-01",
+      "test": "T-01"
+    },
+    {
+      "id": "US-02",
+      "story": "As a reviewer, I want education and subjects so I can assess the academic foundation.",
+      "ac_id": "AC-02",
+      "acceptance": "Given the education section, when inspected, then KBTU, major, school, lyceum, 2024 graduation and nine course entries are present.",
+      "requirements": "FR-02,FR-03",
+      "test": "T-02"
+    },
+    {
+      "id": "US-03",
+      "story": "As a technical reviewer, I want project evidence and honest attribution.",
+      "ac_id": "AC-03",
+      "acceptance": "Given projects, when all work is selected, then four cards, supplied links and the team contribution are visible.",
+      "requirements": "FR-04",
+      "test": "T-03"
+    },
+    {
+      "id": "US-04",
+      "story": "As a visitor, I want personal interests and future plans.",
+      "ac_id": "AC-04",
+      "acceptance": "Given beyond/future sections, when read, then the stated sporting history and IT employment goal appear without invented claims.",
+      "requirements": "FR-05,FR-06",
+      "test": "T-04"
+    },
+    {
+      "id": "US-05",
+      "story": "As a multilingual visitor, I want a complete version in my preferred language.",
+      "ac_id": "AC-05",
+      "acceptance": "Given any of four language links, when followed, then content, navigation, metadata and html lang match the selected language.",
+      "requirements": "FR-07",
+      "test": "T-05"
+    },
+    {
+      "id": "US-06",
+      "story": "As a visitor, I want to retain my place while switching languages.",
+      "ac_id": "AC-06",
+      "acceptance": "Given #projects, when a language is changed with JS available, then the new page retains #projects; without JS, the full page still opens.",
+      "requirements": "FR-08",
+      "test": "T-06"
+    },
+    {
+      "id": "US-07",
+      "story": "As a recruiter, I want a professional link and clear privacy information.",
+      "ac_id": "AC-07",
+      "acceptance": "Given contact, when inspected, then GitHub and a truthful privacy disclosure are available without exposing phone/email/private IDs.",
+      "requirements": "FR-09,NFR-04",
+      "test": "T-07"
+    },
+    {
+      "id": "US-08",
+      "story": "As a visitor, I want to narrow the project list.",
+      "ac_id": "AC-08",
+      "acceptance": "Given all projects, when software or AI is selected, then exactly two matching cards remain and aria-pressed/status update; all restores four.",
+      "requirements": "FR-10",
+      "test": "T-08"
+    },
+    {
+      "id": "US-09",
+      "story": "As a mobile visitor, I want access to every section.",
+      "ac_id": "AC-09",
+      "acceptance": "Given a narrow screen, when menu is activated, then all five links appear; Escape closes the menu and returns focus; links remain accessible without JS.",
+      "requirements": "FR-11",
+      "test": "T-09"
+    },
+    {
+      "id": "US-10",
+      "story": "As a visitor using assistive technology, I want clear structure and keyboard access.",
+      "ac_id": "AC-10",
+      "acceptance": "Given keyboard navigation, when Tab is used, then a visible skip link, focus indication and operable native controls are available.",
+      "requirements": "NFR-02,NFR-03",
+      "test": "T-10"
+    },
+    {
+      "id": "US-11",
+      "story": "As a visitor on a small device, I want a readable layout.",
+      "ac_id": "AC-11",
+      "acceptance": "Given 360/390/768/1440px widths, when each language is viewed, then the page does not overflow horizontally.",
+      "requirements": "NFR-01",
+      "test": "T-11"
+    },
+    {
+      "id": "US-12",
+      "story": "As a visitor, I want reliable and secure pages.",
+      "ac_id": "AC-12",
+      "acceptance": "Given generated pages, when inspected, then no missing local assets, unsafe target links, injected markup or secret files are found.",
+      "requirements": "NFR-05",
+      "test": "T-12"
+    },
+    {
+      "id": "US-13",
+      "story": "As a visitor, I want quick loading.",
+      "ac_id": "AC-13",
+      "acceptance": "Given a cold initial page, when local resource sizes are summed, then total is under 150 KiB and no external fonts/runtime scripts load.",
+      "requirements": "NFR-06",
+      "test": "T-13"
+    },
+    {
+      "id": "US-14",
+      "story": "As a maintainer, I want reproducible changes.",
+      "ac_id": "AC-14",
+      "acceptance": "Given the repository, when the documented build/check commands run, then pages regenerate deterministically and tests record results.",
+      "requirements": "NFR-07",
+      "test": "T-14"
+    },
+    {
+      "id": "US-15",
+      "story": "As a visitor, I want content even if enhancement fails.",
+      "ac_id": "AC-15",
+      "acceptance": "Given JS unavailable, when pages are loaded, then all projects and language/section links are in the HTML; the custom error page links to each locale.",
+      "requirements": "FR-12,NFR-08",
+      "test": "T-15"
+    },
+    {
+      "id": "US-16",
+      "story": "As an evaluator, I want an authentic live release.",
+      "ac_id": "AC-16",
+      "acceptance": "Given the InfinityFree public HTTPS URL, when opened, then all four locales, section paths, assets and mobile views work and launch evidence identifies the final commit.",
+      "requirements": "NFR-05,NFR-08",
+      "test": "T-16"
+    },
+    {
+      "id": "US-17",
+      "story": "As a visitor across browsers, I want the same core experience.",
+      "ac_id": "AC-17",
+      "acceptance": "Given Chrome and Safari, when opened, then essential content, language switching and navigation render and operate in each.",
+      "requirements": "NFR-01,NFR-08",
+      "test": "T-17"
+    }
+  ]
+}

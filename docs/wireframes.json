@@ -1,0 +1,29 @@
+{
+  "desktop": {
+    "width": 1440,
+    "layout": [
+      "Header: wordmark | section navigation | four language links",
+      "Hero: introduction and CTAs | original artwork",
+      "About: heading | biography and facts",
+      "Education: timeline | current study note; three subject columns",
+      "Projects: filters; two-by-two cards",
+      "Beyond: three hobby columns",
+      "Future: heading | stated IT goal",
+      "Contact: professional link and privacy; footer"
+    ]
+  },
+  "mobile": {
+    "width": 390,
+    "layout": [
+      "Header: wordmark | four languages | menu",
+      "Expanded section links (visible by default without JS)",
+      "Hero: introduction, actions, artwork vertically stacked",
+      "About and facts",
+      "Education timeline, study note, three stacked subject groups",
+      "Project filters and four stacked cards",
+      "Three stacked hobbies",
+      "Future goal",
+      "Contact, privacy and back-to-top"
+    ]
+  }
+}
